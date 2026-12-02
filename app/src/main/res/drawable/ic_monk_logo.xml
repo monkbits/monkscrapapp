@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Outer Circular Gradient Shield -->
+    <path
+        android:fillColor="#4F378B"
+        android:pathData="M50,0 C77.61,0 100,22.39 100,50 C100,77.61 77.61,100 50,100 C22.39,100 0,77.61 0,50 C0,22.39 22.39,0 50,0 Z" />
+
+    <!-- Inner Golden Crown/Halo -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M50,18 A8,8 0 1,1 50,34 A8,8 0 1,1 50,18 Z" />
+
+    <!-- Mindful Head Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,36 C43,36 37,42 37,49 C37,52 38.5,55 41,57 L59,57 C61.5,55 63,52 63,49 C63,42 57,36 50,36 Z" />
+
+    <!-- Meditating Lotus Petals -->
+    <path
+        android:fillColor="#E8DEF8"
+        android:pathData="M50,58 C37,58 26,67 20,78 C29,82 39,83 50,83 C61,83 71,82 80,78 C74,67 63,58 50,58 Z" />
+
+    <!-- Accent Lines -->
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M50,63 C41,63 32,69 27,76 C34,79 42,80 50,80 C58,80 66,79 73,76 C68,69 59,63 50,63 Z" />
+</vector>
